@@ -55,6 +55,9 @@
   .navbar {
     width: 85%;
   }
+  .navbar__list {
+    width: 40%;
+  }
 }
 .intro {
   width: 1300px;
@@ -159,6 +162,9 @@
     margin-bottom: 25px;
     margin-top: 25px;
   }
+  .intro__h1 {
+    width: 90%;
+  }
 }
 .ourcollect {
   margin: auto;
@@ -169,15 +175,11 @@
 }
 .ourcollect__card {
   display: flex;
-  position: absolute;
-  top: 900px;
   margin: auto;
-  width: 1100px;
   justify-content: space-between;
 }
 .ourcollect__img {
-  position: relative;
-  top: 75px;
+  width: 1100px;
 }
 .ourcollect__H4 {
   font-family: "Fraunces";
@@ -186,7 +188,7 @@
   font-size: 24px;
   line-height: 32px;
   text-align: center;
-  color: #333D4B;
+  color: #333d4b;
 }
 .ourcollect__P {
   font-family: "Barlow";
@@ -196,7 +198,7 @@
   line-height: 26px;
   text-align: center;
   width: 250px;
-  color: #333D4B;
+  color: #333d4b;
 }
 
 @media only screen and (max-width: 480px) {
@@ -207,24 +209,19 @@
     flex-direction: column;
     width: 100%;
     align-items: center;
-    margin: 0%;
-    margin: 0%;
   }
   .ourcollect__img {
-    width: 100%;
+    width: 90%;
     margin: 0%;
   }
 }
-@media only screen and (max-width: 912px) {
+@media (max-width: 912px) {
   .ourcollect {
-    width: 100%;
+    width: 70%;
   }
   .ourcollect__card {
     flex-direction: column;
-    width: 100%;
     align-items: center;
-    margin: 0%;
-    margin: 0%;
   }
   .ourcollect__texts {
     display: flex;
@@ -236,18 +233,16 @@
     display: flex;
   }
   .ourcollect__img {
-    width: 95%;
-    top: 220px;
+    width: 90%;
   }
   .ourcollect__P {
     text-align: start;
-    width: 300px;
   }
 }
 .whyus {
   margin: auto;
   width: 1200px;
-  margin-top: 500px;
+  margin-top: 100px;
   background-color: #333d4b;
   display: flex;
   flex-direction: column;
@@ -293,7 +288,7 @@
   width: 300px;
   height: 300px;
   position: absolute;
-  top: 1620px;
+  top: 1500px;
   border-radius: 3%;
 }
 .whyus__card2 {
@@ -305,7 +300,7 @@
   width: 300px;
   height: 300px;
   position: absolute;
-  top: 1620px;
+  top: 1500px;
   margin-left: 350px;
   border-radius: 3%;
 }
@@ -318,7 +313,7 @@
   width: 300px;
   height: 300px;
   position: absolute;
-  top: 1620px;
+  top: 1500px;
   margin-left: 700px;
   border-radius: 3%;
   text-align: center;
@@ -379,7 +374,7 @@
 @media only screen and (max-width: 912px) {
   .whyus {
     width: 90%;
-    margin-top: 1200px;
+    margin-top: 100px;
     height: 1000px;
     align-items: center;
   }
@@ -397,20 +392,20 @@
     justify-content: space-between;
   }
   .whyus__card1 {
-    top: 2250px;
+    top: 2000px;
     height: 300px;
     width: 80%;
     flex-direction: row;
   }
   .whyus__card2 {
-    top: 2570px;
+    top: 2325px;
     height: 300px;
     width: 80%;
     margin: 0%;
     flex-direction: row;
   }
   .whyus__card3 {
-    top: 2890px;
+    top: 2650px;
     height: 300px;
     width: 80%;
     margin: 0%;
@@ -431,7 +426,7 @@
 .howwork {
   margin: auto;
   width: 1100px;
-  margin-top: 300px;
+  margin-top: 200px;
   margin-bottom: 100px;
 }
 .howwork__h4 {
@@ -529,7 +524,7 @@
 }
 @media only screen and (max-width: 912px) {
   .howwork {
-    margin-top: 400px;
+    margin-top: 500px;
     width: 85%;
   }
   .howwork__cards {
@@ -689,6 +684,37 @@
     margin-bottom: 30px;
   }
 }
+@media only screen and (max-width: 912px) {
+  .aboutintr {
+    width: 95%;
+    padding: 100px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 30px;
+    border-radius: 5%;
+    height: 400px;
+    background-position: -200px;
+  }
+  .aboutintr__h2 {
+    font-size: 40px;
+    width: 90%;
+    line-height: 60px;
+  }
+  .aboutintr__p {
+    width: 90%;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    /* or 167% */
+    color: #fefcf7;
+    mix-blend-mode: normal;
+    opacity: 0.8;
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+}
 .headq {
   width: 1200px;
   margin: auto;
@@ -710,6 +736,14 @@
   width: 1000px;
 }
 .headq__h3 {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 32px;
+  line-height: 36px;
+  color: #333D4B;
+}
+.headq__h31 {
   font-family: "Fraunces";
   font-style: normal;
   font-weight: 900;
@@ -739,6 +773,28 @@
     width: 80%;
     margin: auto;
     gap: 50px;
+  }
+}
+@media only screen and (max-width: 912px) {
+  .headq {
+    width: 80%;
+  }
+  .headq__cards {
+    width: 100%;
+    margin: auto;
+    gap: 25px;
+  }
+  .headq__img {
+    margin-bottom: 20px;
+  }
+  .headq__h3 {
+    margin-bottom: 50px;
+    font-size: 25px;
+  }
+  .headq__h31 {
+    margin-bottom: 50px;
+    width: 220px;
+    font-size: 25px;
   }
 }
 .our {
@@ -783,6 +839,30 @@
   .our__p {
     width: 95%;
     text-align: center;
+  }
+  .our__h2 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+}
+@media only screen and (max-width: 912px) {
+  .our {
+    width: 95%;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+  }
+  .our__left {
+    width: 40%;
+    height: 500px;
+  }
+  .our__right {
+    width: 95%;
+  }
+  .our__p {
+    width: 90%;
+    text-align: center;
+    font-size: 15px;
   }
   .our__h2 {
     margin-top: 20px;
@@ -849,6 +929,35 @@
     margin-top: 50px;
   }
 }
+@media only screen and (max-width: 912px) {
+  .uncompro {
+    width: 95%;
+    border-radius: 10px;
+    text-align: center;
+    flex-direction: column;
+    position: relative;
+    height: 550px;
+    padding: 0;
+    padding-top: 100px;
+    height: 400px;
+    margin-top: 300px;
+  }
+  .uncompro__right {
+    top: -200px;
+    width: 75%;
+    height: 300px;
+    left: -660px;
+    border-radius: 5%;
+  }
+  .uncompro__h2 {
+    margin: auto;
+  }
+  .uncompro__p {
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+  }
+}
 .createintro {
   margin: auto;
   background-image: url(../imges2/Group777.png);
@@ -893,6 +1002,22 @@
     margin: auto;
     width: 90%;
     text-align: center;
+  }
+}
+@media only screen and (max-width: 912px) {
+  .createintro {
+    width: 95%;
+    border-radius: 5%;
+    padding: 70px 20px;
+    background-position: -200px;
+    justify-content: center;
+  }
+  .createintro__h1 {
+    font-size: 50px;
+    margin-bottom: 25px;
+  }
+  .createintro__p {
+    width: 60%;
   }
 }
 .howdoyou {
@@ -1030,6 +1155,18 @@
     margin-top: 50px;
   }
 }
+@media only screen and (max-width: 912px) {
+  .howdoyou {
+    width: 95%;
+  }
+  .howdoyou__left {
+    display: none;
+  }
+  .howdoyou__h2 {
+    margin-top: 50px;
+    margin-bottom: 20px;
+  }
+}
 .summary {
   width: 1200px;
   margin: auto;
@@ -1099,6 +1236,21 @@ span {
     line-height: 50px;
   }
 }
+@media only screen and (max-width: 912px) {
+  .summary {
+    width: 95%;
+    align-items: center;
+  }
+  .summary__card {
+    width: 100%;
+    height: 250px;
+    margin-bottom: 30px;
+  }
+  .summary__h2 {
+    font-size: 30px;
+    line-height: 50px;
+  }
+}
 .howworkk {
   width: 1300px;
   margin: auto;
@@ -1162,6 +1314,24 @@ span {
   .howworkk__p {
     text-align: center;
     width: 360px;
+  }
+}
+@media only screen and (max-width: 912px) {
+  .howworkk {
+    width: 100%;
+  }
+  .howworkk__cards {
+    gap: 10px;
+  }
+  .howworkk__h1 {
+    font-size: 50px;
+  }
+  .howworkk__h3 {
+    font-size: 25px;
+  }
+  .howworkk__p {
+    width: 95%;
+    font-size: 13px;
   }
 }
 a {

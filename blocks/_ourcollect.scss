@@ -1,102 +1,87 @@
-.ourcollect{
-    margin: auto;
-    width: 1200px;
+.ourcollect {
+  margin: auto;
+  width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  &__card{
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    margin: auto;
+    justify-content: space-between;
+  }
 
+  &__img {
+    width: 1100px;
+  }
+
+  &__H4 {
+    font-family: "Fraunces";
+    font-style: normal;
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 32px;
+
+    text-align: center;
+
+    color: #333d4b;
+  }
+
+  &__P {
+    font-family: "Barlow";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: center;
+
+    width: 250px;
+
+    color: #333d4b;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .ourcollect {
+    width: 100%;
+    &__card {
+      flex-direction: column;
+      width: 100%;
+      align-items: center;
+    }
+
+    &__img {
+      width: 90%;
+      margin: 0%;
+    }
+  }
+}
+
+@media  (max-width: 912px) {
+  .ourcollect {
+    width: 70%;
     &__card{
-        display: flex;
-        position: absolute;
-        top: 900px;
-        margin: auto;
-
-        width: 1100px;
-
-        justify-content: space-between;
+      flex-direction: column;
+      align-items: center;
     }
 
-    &__img{
-        position: relative;
-        top: 75px;
+    &__texts {
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      justify-content: space-around;
     }
 
-    &__H4{ 
-        font-family: 'Fraunces';
-        font-style: normal;
-        font-weight: 900;
-        font-size: 24px;
-        line-height: 32px;
-
-        text-align: center;
-    
-        color: #333D4B;
+    &__cards{
+      display: flex;
     }
 
-    &__P{
-        font-family: 'Barlow';
-        font-style: normal;
-        font-weight: 400;
-        font-size: 16px;
-        line-height: 26px;
-        text-align: center;
-
-        width: 250px;
-    
-        color: #333D4B;
+    &__img {
+      width: 90%;
     }
-}
 
-@media only screen and (max-width: 480px){
-    .ourcollect{
-        width: 100%;
-        &__card{
-            flex-direction: column;
-            width: 100%;
-            align-items: center;
-            margin: 0%;
-            margin: 0%;
-        }
-
-        &__img{
-            width: 100%;
-            margin: 0%;
-        }
+    &__P {
+      text-align: start;
     }
-}
-
-
-@media only screen and (max-width: 912px){
-    .ourcollect{
-        width: 100%;
-        &__card{
-            flex-direction: column;
-            width: 100%;
-            align-items: center;
-            margin: 0%;
-            margin: 0%;
-        }
-
-        &__texts{
-            display: flex;
-            flex-direction: column;
-            align-items: start;
-            justify-content: space-around;
-        }
-
-        &__cards{
-            display: flex;
-        }
-
-        &__img{
-            width: 95%;
-            top:220px;
-        }
-
-        &__P{
-            text-align: start;
-            width: 300px;
-        }
-
-    }
+  }
 }

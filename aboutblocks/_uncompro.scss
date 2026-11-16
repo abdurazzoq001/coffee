@@ -68,3 +68,38 @@
         }
     }
 }
+
+
+
+
+@media only screen and (max-width: 912px){
+    .uncompro{
+        width: 95%;
+        border-radius: 10px;
+        text-align: center;
+        flex-direction: column;
+        position: relative;
+        height: 550px;
+        padding: 0;
+        padding-top: 100px;
+        height: 400px;
+        margin-top: 300px;
+        &__right{
+            top: -200px;
+            width: 75%;
+            height: 300px;
+            left: -660px;
+            border-radius: 5%;
+        }
+
+        &__h2{
+            margin: auto;
+        }
+
+        &__p{
+            width: 80%;
+            margin: auto;
+            margin-top: 50px;
+        }
+    }
+}

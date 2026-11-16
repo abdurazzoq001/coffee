@@ -31,6 +31,16 @@
         color: #333D4B;
     }
 
+    &__h31{
+        font-family: 'Fraunces';
+        font-style: normal;
+        font-weight: 900;
+        font-size: 32px;
+        line-height: 36px;
+
+        color: #333D4B;
+    }
+
     &__li{
         font-family: 'Barlow';
         font-style: normal;
@@ -53,6 +63,33 @@
             width: 80%;
             margin: auto;
             gap: 50px;
+        }
+    }
+}
+
+
+@media only screen and (max-width: 912px){
+    .headq{
+        width: 80%;
+        &__cards{
+            width: 100%;
+            margin: auto;
+            gap: 25px;
+        }
+
+        &__img{
+            margin-bottom: 20px;
+        }
+
+        &__h3{
+            margin-bottom: 50px;
+            font-size: 25px;
+        }
+
+        &__h31{
+            margin-bottom: 50px;
+            width: 220px;
+            font-size: 25px;
         }
     }
 }
